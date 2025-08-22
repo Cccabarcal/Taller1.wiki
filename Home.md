@@ -1,4 +1,3 @@
 Welcome to the Taller1 wiki!
 
-
-(taller-1)
+https://github.com/Cccabarcal/Taller1/wiki/Taller-1
